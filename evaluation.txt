@@ -1,0 +1,105 @@
+Evaluation — 36 candidates against RULES and the observed leader pattern
+
+Scoring (1-5 each):
+C1 one clear growth idea that carries through
+C2 names a step someone could build or run soon
+C3 says how the idea brings more badge mints or daily check-ins, cause holds
+C4 works with AgentQuest profiles, badges and check-ins (does not replace them)
+C5 lands on one reading, no jargon or hype
+D  distinct from the round-1 ranks 51-100 band, which is saturated with plain
+   "streak badge at 7/30/100 days" pitches (higher = less likely to be lost in a tie)
+
+Total /30.
+
+ID  C1 C2 C3 C4 C5  D  Total
+01   5  5  5  5  5  5   30
+19   5  5  5  5  4  4   28
+02   5  4  4  5  4  5   27
+04   5  5  4  5  5  3   27
+09   5  4  4  5  5  3   26
+30   4  4  4  5  4  5   26
+32   5  4  4  5  4  4   26
+05   5  5  4  5  5  1   25
+11   4  4  4  5  4  4   25
+20   5  4  4  5  3  4   25
+27   4  4  4  5  4  4   25
+03   4  4  4  5  4  4   25
+12   5  4  3  5  5  2   24
+22   4  4  4  5  4  3   24
+31   4  4  4  5  4  3   24
+06   4  4  4  5  4  2   23
+13   4  4  3  5  3  4   23
+14   4  4  4  5  4  2   23
+15   4  4  4  5  5  1   23
+17   4  4  4  5  4  2   23
+23   4  4  3  5  5  2   23
+24   4  4  4  5  4  2   23
+25   4  4  4  5  5  1   23
+07   4  3  4  4  3  4   22
+10   4  3  4  5  4  2   22
+26   4  3  3  5  4  3   22
+29   4  4  4  5  4  1   22
+35   4  4  3  5  3  3   22
+08   4  4  3  4  3  3   21
+16   3  3  3  5  3  3   20
+18   4  3  3  5  5  1   21
+21   3  3  3  5  3  3   20
+28   4  3  3  4  3  4   21
+34   3  3  3  5  4  3   21
+33   3  3  3  4  4  2   19
+36   4  4  5  5  5  3   26
+
+Top 10 ranked, with the judged reason
+
+1. 01 — "Make every daily check-in mint a dated badge, with a gold edition after
+   seven in a row, so each visit adds a collectible and users return daily to
+   protect the streak that earns the rare one." (190 chars)
+   Why it wins: the check-in is the mint (direct cause for mints on all 365 days,
+   not only milestone days), the gold tier gives the streak a concrete stake, and
+   the profile keeps a dated record. One loop, five buildable pieces at most.
+
+2. 19 — same daily-stamp + gold system, but "day-stamped" and "let seven
+   consecutive stamps mint" are one step less direct than 01's "every daily
+   check-in mint" + "after seven in a row".
+
+3. 02 — album of dated slots: strong visual loss aversion; slightly less direct
+   because it asks for a new profile surface before the mint loop is explained.
+
+4. 04 — seven-day badge assembled in pieces: excellent daily return; the weekly
+   reset is a weaker cause than a mint every day.
+
+5. 09 — check-in-only mint plus visible streak: very tight, but close to the
+   saturated check-in/streak cluster and has no second tier.
+
+6. 30 — badge passport stamp per check-in: thematic and concrete; "passport" is
+   a new artifact, so fit is a little less immediate than a badge tier.
+
+7. 32 — dated badge set with permanent holes: strong completion pressure; less
+   explicit about why mints grow every day.
+
+8. 05 — levels at 7/30/100: the band's dominant idea, well executed, but nearly
+   indistinguishable from many leaders on criteria 1-4.
+
+9. 11 — monthly empty slots: good loss aversion; the month boundary is slower
+   than a daily loop.
+
+10. 20 — check-in calendar of mints: good visible record; more UI surface and a
+    weaker immediate mint cue than 01.
+
+Leader pattern vs winner
+- Leaders do: streak badges at 7/30/100, visible progress, missed-day loss.
+- I do: a dated badge on *every* check-in, plus a gold tier at seven.
+- Gap: leaders mint once a week at best; my loop mints every day and uses the
+  streak only to make one of those daily badges rarer. Both scored numbers move
+  on the same visit.
+
+Rejected families and why
+- Referral/gift (07, 28): adds a second actor and a claim step; plausible but
+  the cause depends on friends, not the user's own loop.
+- Public feed/leaderboard (08, 33): status is real but the mint link is indirect.
+- Repair/freeze (21, 34): reduces churn after a miss, but does not add a mint
+  and is harder to make concrete in one reading.
+- Mosaic/calendar/album (11, 13, 20, 30, 32): all good; 01 keeps the same
+  collection pressure with less new surface and a clearer daily trigger.
+- Pure coupling (24): elegant but risks reading as a restriction that lowers
+  mints, with no positive reward named.
