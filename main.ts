@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const SOURCE =
-  'Make every daily check-in mint a dated badge, with a gold edition after seven in a row, so each visit adds a collectible and users return daily to protect the streak that earns the rare one.';
+  'Mint a dated badge on every daily check-in and a gold edition at seven in a row, so every visit mints a badge and users return daily to protect the streak that earns the gold.';
 const FALLBACK =
   'Check in daily to mint a dated badge and keep your streak alive.';
 const MAX = 240;
